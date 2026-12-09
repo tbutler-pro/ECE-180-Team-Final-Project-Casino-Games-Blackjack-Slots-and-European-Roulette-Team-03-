@@ -1,4 +1,4 @@
-# ECE-180-Team-Final-Project-Casino-Games-Blackjack-Slots-and-European-Roulette-Team-03-
+# ECE-170-Team-Final-Project-Casino-Games-Blackjack-Slots-and-European-Roulette-Team-03-
 
 This repository contains C implementations of casino games, including Blackjack, slots, and European roulette.
 
